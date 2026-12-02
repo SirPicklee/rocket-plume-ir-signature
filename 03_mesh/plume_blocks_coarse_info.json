@@ -1,0 +1,39 @@
+{
+ "level": "coarse",
+ "nodes": 19639,
+ "cells": 19150,
+ "faces": 38788,
+ "total_area_m2": 447.275265401387,
+ "min_cell_area": 1.848596356449799e-05,
+ "negative_cells": 0,
+ "min_angle_quality": 0.29289321881345154,
+ "worst_cell_xy": [
+  -0.1603059666666667,
+  0.20800292723059763
+ ],
+ "max_aspect": 190.3871283322301,
+ "unclassified_boundary_faces": 0,
+ "zone_faces": {
+  "interior-fluid": 37812,
+  "inlet": 25,
+  "nozzle_wall": 150,
+  "lip": 3,
+  "body_wall": 30,
+  "farfield_upstream": 30,
+  "farfield_top": 280,
+  "outlet": 58,
+  "axis": 400
+ },
+ "dx_nozzle_mm": 11.27649333333336,
+ "first_dr_wall_mm": 6.550399414981256,
+ "dr_axis_mm": 34.2825298313677,
+ "xs3_monotonic": true,
+ "xs3_ends": [
+  -5.0,
+  1.164682
+ ],
+ "worst_aspect_xy": [
+  39.68268811944628,
+  0.5194666666666666
+ ]
+}

@@ -1,0 +1,18 @@
+# Fluent / Ansys
+*.cas.h5
+*.dat.h5
+*.msh
+*.trn
+*.wbpj
+*_files/
+*.scdocx
+
+# RADCAL build products
+05_ir/radcal_build/
+05_ir/libradcal.*
+05_ir/*.npz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
